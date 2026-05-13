@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Premium Vibrant Palette -->
+    <color name="colorPrimary">#6200EE</color>
+    <color name="colorPrimaryVariant">#3700B3</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+
+    <color name="colorSecondary">#03DAC6</color>
+    <color name="colorSecondaryVariant">#018786</color>
+    <color name="colorOnSecondary">#000000</color>
+
+    <color name="colorBackground">#F8F9FA</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorError">#B00020</color>
+
+    <!-- Specific Semantic Colors -->
+    <color name="successGreen">#4CAF50</color>
+    <color name="warningOrange">#FF9800</color>
+    <color name="dangerRed">#F44336</color>
+
+    <!-- Subject Colors -->
+    <color name="mathColor">#FFE0B2</color>
+    <color name="mathColorDark">#F57C00</color>
+
+    <color name="scienceColor">#C8E6C9</color>
+    <color name="scienceColorDark">#388E3C</color>
+
+    <color name="socialColor">#BBDEFB</color>
+    <color name="socialColorDark">#1976D2</color>
+
+    <color name="textPrimary">#212121</color>
+    <color name="textSecondary">#757575</color>
+    
+    <color name="cardShadow">#1A000000</color>
+</resources>

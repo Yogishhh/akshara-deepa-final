@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AksharaDeepa</string>
+    <string name="daily_goal">Daily Goal</string>
+    <string name="weak_chapters">Focus Areas</string>
+    <string name="subjects">Subjects</string>
+    <string name="strength_map">Strength Map</string>
+    <string name="start_quiz">Start Quiz</string>
+</resources>

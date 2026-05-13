@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Permission for Daily Goal Notifications -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@android:drawable/sym_def_app_icon"
+        android:label="AksharaDeepa"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AksharaDeepa">
+        
+        <activity
+            android:name=".presentation.ui.MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        
+        <activity
+            android:name=".presentation.ui.ChapterListActivity"
+            android:exported="false" />
+            
+        <activity
+            android:name=".presentation.ui.QuizActivity"
+            android:exported="false" />
+            
+        <activity
+            android:name=".presentation.ui.ReviewActivity"
+            android:exported="false" />
+            
+        <activity
+            android:name=".presentation.ui.ReadingActivity"
+            android:exported="false" />
+            
+        <activity
+            android:name=".presentation.ui.ProfileActivity"
+            android:exported="false" />
+            
+        <activity
+            android:name=".presentation.ui.AboutActivity"
+            android:exported="false" />
+            
+        <activity
+            android:name=".presentation.ui.FlashcardsActivity"
+            android:exported="false" />
+            
+        <activity
+            android:name=".presentation.ui.GlossaryActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>
